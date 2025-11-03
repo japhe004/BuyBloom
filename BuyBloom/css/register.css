@@ -1,0 +1,80 @@
+
+body,form{
+   
+    background-color: gray;
+
+     background-image: url("../assets/background.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+
+form{
+     background-image: url("../assets/background.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    /* transparency, we use opacity*/
+    
+}
+form{
+    background-color: rgb(230, 233, 235);
+    width: 50%;
+    margin: auto;
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 0 18px rgba(255, 255, 255, 0.4)
+}
+legend{
+    font-size: 30px;
+    text-align: center;
+    font-weight: bolder;
+}
+input[type=text],input[email],input[type=password],input[type=date],input[type=datetime-local],input[type=tel],select{
+    background-color: rgb(190, 202, 177);
+    width: 100%;
+    box-shadow: 0 0 8px rgba(0,0,0,0.3);
+    height: 40px;
+    border-radius: 10px;
+    border:none;/*remove border*/
+    margin-top: 10px;
+    padding-left: 10px
+    
+    
+}
+.a{
+    display: block;
+    margin: auto;
+    padding: 10px 20px;
+    border-radius:  20px;
+    box-shadow: 0 0px 8px 1px rgb(17, 16, 16);
+    background-color: rgb(144, 153, 124)
+}
+/* Below is  styling for the email field coz it was not being 
+styled wit othe element despite being called with other elements 
+I just used an id(#) c0z we had defined it prior in the email 
+tag which we had did it to variety of the elements*/
+
+
+
+#email{
+   background-color: rgb(220, 229, 199);
+   border: none;
+   border-radius: 5px;
+   box-shadow: 0 0 8px rgba(0,0,0,0.3);
+   
+}
+
+/* One for textarea field*/
+#message{
+     background-color: rgb(222, 217, 206);
+   border: none;
+   border-radius: 9px;
+   color: rgb(16, 17, 17);
+    padding: 10px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.3);
+}
+.a:hover{
+    background-color: bisque;
+}
+

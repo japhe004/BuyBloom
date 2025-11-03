@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon"  href="assets/register.png" >
+    <title>Register Page - BuyBloom</title>
+    <link rel="stylesheet" href="css/register.css">
+</head>
+<body>
+    
+
+    <form action="">
+
+        <legend>
+            Create an Account
+        </legend>
+
+        <br>
+
+        <label for="firstname">Firstname</label>
+        <input type="text" placeholder="Enter Your Firstname" id="firstname"  required>
+        <br><br>
+
+        <label for="surname">Surname</label>
+        <input type="text" placeholder="Enter Your Surname" id="surname" required>
+        <br><br>
+
+        <label for="email" >Email Address</label>
+        <input type="email" placeholder="e.g email@gail.com" id="email" required>
+        <br><br>
+
+        <label for="pwd">Password</label>
+        <input type="password" placeholder="Enter Your Password" id="pwd" required>
+        <br><br>
+
+        <label for="cpwd">Confirm Password</label>
+        <input type="password" placeholder="Confirm Your Password" id="cpwd" required>
+        <br><br>
+        <label for="YOB">Birthday</label>
+        <input type="date" id="YOB" required>
+        <br><br>
+
+        <label for="DT">Date and Time</label>
+        <input type="datetime-local" id="DT" required>
+        <br><br>
+
+        <label for="Phone">Phone Number</label>
+        <input type="tel" placeholder="eg 0744443455" id="phone" required>
+        <br><br>
+
+        <label for="file">Upload CV/Resume: </label>
+        <input type="file" id="file" required>
+        <br><br>
+
+        <label for="YOS">Year of Study</label>
+        <!--Drop down list-->
+        <select name="" id="YOS">
+            <option value="" disabled >--Select--</option>
+            <option value="1st Year">1st Year</option>
+            <option value="2nd Year">2nd Year</option>
+            <option value="3rd Year">3rd Year</option>
+            <option value="4th Year" >4th Year</option>
+            <option value="Post Graduate"disabled>Post Graduate</option>
+        </select>
+        <br><br>
+
+        <p>Choose you favourite football team</p>
+        <input type="radio" id="Manchester United" name="team" >
+        <label for="Manchester United">Manchester United</label>
+        
+        <br>
+
+        <input type="radio" id="Chelsea" name="team">
+        <label for="Chelsea">Chelsea</label>
+
+        <br>
+
+        <input type="radio" id="Arsenal" name="team">
+        <label for="Arsenal">Arsenal</label>
+        <br><br>
+
+        <p>Select programming languages that you are profficient in</p>
+        <input type="checkbox" id="Python" name= "Python">
+        <label for="Python">Python</label >
+        <br>
+        <input type="checkbox" id="JavaScript" name="JavaScript">
+        <label for="JavaScript">JavaScript</label>
+        <br>
+        <input type="checkbox" id="Java" name="Java">
+        <label for="Java">Java</label>
+        <br>
+        <input type="checkbox" id="C++" name="C++">
+        <label for="C++">C++</label>
+        <br><br>
+
+        <label for="message">Describe yourself</label>
+        <br>
+        <textarea name="" id="message" cols="30" rows="10"></textarea>
+        <br><br>
+        <!--
+        <input type="submit" value="Register now">
+                 OR
+        -->
+       <button type="submit" class="a"> Register now</button>
+        <!-- 
+        for reset button
+        
+        <button type="reset">clear cache</button>
+           
+        -->
+
+        <p>
+            <marquee behavior="alternate" direction="left">
+                <strong style="color: rgb(245, 245, 245);"> You future starts with a Single Click 
+                </strong>
+            </marquee>
+        </p>
+    </form>
+    <br><br><br><br>
+</body>
+</html>

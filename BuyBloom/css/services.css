@@ -1,0 +1,95 @@
+
+body{
+    background-color: rgb(147, 167, 156);
+}
+h1{
+    text-align: center; /*putting heading at the center*/
+    font-size: 36px;
+}
+
+/*the id selector for headings*/
+#heading1{
+    font-size: 28px;
+    color: rgb(222, 119, 165);
+}
+
+#heading2{
+    font-size: 24px;
+    color: green;
+}
+
+/*the class selector for paragraph*/
+.paragraph{
+    font-weight:bold ;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/*div divides the related content into sections*/
+
+
+#VIP{
+    background-color: lightgray;
+
+    display: flex; /*side by side use flex then grid horizontal*/
+
+    margin: 40px;
+    padding: 30px;
+    border-radius: 30px;
+
+}
+/*targeting the image inside the div in VIP section*/
+#VIP img{
+    border-radius: 150px;
+    margin-right: 20px;
+}
+#VIP:hover{
+    background-color:black;
+    color: aliceblue;
+}
+
+#shipping{
+    display: flex;
+    margin: 40px;
+}
+#mydiv{
+    margin-left: 40px;
+}
+
+#mydiv img{
+    border-radius: 30px;
+}
+
+
+
+/*assignment 2*/
+
+#a{
+    display: flex;
+}
+
+#b{
+    background-color: slategray;
+    color: whitesmoke;
+    margin-left: 40%;
+    margin-bottom: 50px;
+}
+
+#b:hover{
+    background-color: darkslategray;
+    color: lightgray;
+}
+
+.a, img{
+    margin-left: 60px; 
+    background-color: rgb(129, 145, 128);
+    box-shadow: 2px 8px 40px rgba(14, 13, 13, 0.3);
+    border-radius: 50px;
+    padding: 40px;
+}
+
+
+/*Aligning list items with parent element's margin */
+.a ul {
+     padding: 14px; 
+}
+
